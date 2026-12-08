@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "MapsOffline",
+    "slug": "mapsoffline",
+    "scheme": "mapsoffline",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F8FB",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mapsoffline.app"
+    },
+    "android": {
+      "package": "com.mapsoffline.app",
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "backgroundColor": "#1A73E8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "@maplibre/maplibre-react-native",
+      "expo-sqlite",
+      "expo-sharing",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 192,
+          "backgroundColor": "#1A73E8"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O MapsOffline usa sua localização para mostrar onde você está e guiar a navegação pelas rotas salvas."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
